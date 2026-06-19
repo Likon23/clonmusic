@@ -1,0 +1,2 @@
+pypresence
+yt-dlp
